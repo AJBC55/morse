@@ -1,7 +1,7 @@
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 TARGET = test_morse
-SOURCES = test_morse.c ../morse.c
+SOURCES = test_morse.c ../src/morse.c
 
 .PHONY: all run clean
 
